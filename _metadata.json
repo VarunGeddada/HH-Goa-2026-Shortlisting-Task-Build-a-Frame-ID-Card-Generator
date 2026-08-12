@@ -1,0 +1,25 @@
+{
+  "hash": "268f578b",
+  "configHash": "4fd8a37e",
+  "lockfileHash": "29ceae6f",
+  "browserHash": "5ef79c6a",
+  "optimized": {
+    "canvas-confetti": {
+      "src": "../../canvas-confetti/dist/confetti.module.mjs",
+      "file": "canvas-confetti.js",
+      "fileHash": "7fc27139",
+      "needsInterop": false
+    },
+    "heic2any": {
+      "src": "../../heic2any/dist/heic2any.js",
+      "file": "heic2any.js",
+      "fileHash": "6dc8f779",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-BUSYA2B4": {
+      "file": "chunk-BUSYA2B4.js"
+    }
+  }
+}
